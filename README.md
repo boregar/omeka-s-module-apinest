@@ -2,9 +2,7 @@
 
 When you request an item from the Omeka S APIs, the linked data contained in the JSON-LD response require additional queries to be retrieved. This module allows you to get them nested directly into the initial response.
 
-Current version: v0.1.4
-
-This module is still under active development. It is recommended to wait for the v1.0 release before using it on a production environment.
+Current version: v1.0.5
 
 ## Installation
 
@@ -15,7 +13,7 @@ See general end user documentation for [Installing a module](http://omeka.org/s/
 Once installed and activated, click the **Configure** button to set the following settings:
 - **Allowed APIs**: only requests sent through these APIs will be processed. Leave unchecked to disable the processing.
   - **REST API**: the module will process the requests sent to the `/api/items/` endpoint.
-  - **PHP API**: the module will process the queries received by the item show page *(more implementations to come…)*.
+  - **PHP API**: the module will process the queries received by the item show page.
 - **Default merge key**:
   - **Linked data**: if checked, the data will be added to the JSON-LD tree under its corresponding key.
   - **apinest**: if checked, the data will be added to the `o:apinest` key.
